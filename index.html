@@ -862,12 +862,12 @@ $("img").onclick=()=>{const z0=zm,p0=pan,pm0=pm,W=(mode=="grille"&&size==144)?24
   EXPO=true;mark();if(mode=="grille")grids[size].forEach(it=>it&&it.o&&relab(it));expoLab(false);R.setPixelRatio(mode=="grille"&&size==144?1:Math.min(devicePixelRatio,2));zm=1;pan=[0,0];pm=false;R.setSize(W,Hg,false);cam.aspect=W/Hg;cam.updateProjectionMatrix();view();R.render(sc,cam);
   const c=document.createElement("canvas"),x=c.getContext("2d");
   const wrap=(txt,font,mw)=>{x.font=font;const L=[];String(txt).split("\n").forEach(par=>{let cur="";par.split(" ").forEach(wd=>{const tt=cur?cur+" "+wd:wd;if(x.measureText(tt).width>mw&&cur){L.push(cur);cur=wd}else cur=tt});L.push(cur)});return L};
-  const tfs=Math.round(26*u),tl=Math.round(tfs*1.25),TL=t?wrap(t,"600 "+tfs+"px Georgia,serif",W-80*u):[],th=t?Math.round(14*u)+TL.length*tl+Math.round(8*u):Math.round(8*u);
+  const tfs=Math.round(38*u),tl=Math.round(tfs*1.25),TL=t?wrap(t,"600 "+tfs+"px Georgia,serif",W-80*u):[],th=t?Math.round(14*u)+TL.length*tl+Math.round(8*u):Math.round(8*u);
   const ffs=Math.round(13*u),fl=Math.round(ffs*1.4),FL=footer?wrap(footer,ffs+"px system-ui,sans-serif",W-80*u):[];
   const ih=im?Math.round(Math.min(logoH,90)*u*.8):0,iw=im?Math.round(im.width*ih/im.height):0,lic=window.LICN?Math.round(24*u):0;
   const fh=(im?ih+Math.round(8*u):0)+(FL.length?FL.length*fl+Math.round(12*u):0)+Math.round(8*u)+lic;
   const LS=!!($("land")&&$("land").checked)&&mode=="grille"&&(size==49||size==144);
-  if(LS){const CW=Math.round(W*1.414),CH=W,tf2=Math.round(17*u),tl2=Math.round(tf2*1.2),
+  if(LS){const CW=Math.round(W*1.414),CH=W,tf2=Math.round(34*u),tl2=Math.round(tf2*1.2),
    TLw=t?wrap(t,"600 "+tf2+"px Georgia,serif",CW-60*u):[],th2=t?Math.round(8*u)+TLw.length*tl2+Math.round(4*u):Math.round(6*u),FLw=footer?wrap(footer,ffs+"px system-ui,sans-serif",CW-80*u):[],fh2=(im?ih+Math.round(8*u):0)+(FLw.length?FLw.length*fl+Math.round(12*u):0)+Math.round(8*u)+lic;
    let G=CH-th2-fh2,Gw=Math.round(G*W/Hg);if(Gw>CW-Math.round(20*u)){Gw=CW-Math.round(20*u);G=Math.round(Gw*Hg/W)}
    c.width=CW;c.height=CH;x.fillStyle=bg;x.fillRect(0,0,CW,CH);

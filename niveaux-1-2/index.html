@@ -679,7 +679,7 @@ st.addEventListener("pointerup",()=>{if(down&&down.it){const it=down.it;it.r=[it
 function dl(name,url){const a=document.createElement("a");a.href=url;a.download=name;a.click()}
 $("img").onclick=()=>{const z0=zm,p0=pan;zm=1;pan=[0,0];view();const OLS=rootG.children.filter(o=>o.userData&&o.userData.ol!==undefined);OLS.forEach(o=>o.material.color.set(0x3a2760));R.render(sc,cam);OLS.forEach(o=>o.material.color.set(o.userData.ol));const c=document.createElement("canvas"),w=R.domElement.width,h=R.domElement.height,x=c.getContext("2d"),t=title();c.width=w;c.height=h;
  x.fillStyle="#ffffff";x.fillRect(0,0,w,h);x.drawImage(R.domElement,0,0);
- if(t){const sf0=h/st.clientHeight,fs0=Math.round(parseFloat(getComputedStyle($("ttl")).fontSize)*sf0),L0=[];x.fillStyle="#241c2b";x.font="600 "+fs0+"px Georgia,serif";x.textAlign="center";
+ if(t){const sf0=h/st.clientHeight,fs0=Math.round(parseFloat(getComputedStyle($("ttl")).fontSize)*sf0*1.5),L0=[];x.fillStyle="#241c2b";x.font="600 "+fs0+"px Georgia,serif";x.textAlign="center";
   let cur0="";t.split(" ").forEach(wd=>{const tt=cur0?cur0+" "+wd:wd;if(x.measureText(tt).width>w-48*sf0&&cur0){L0.push(cur0);cur0=wd}else cur0=tt});L0.push(cur0);
   L0.forEach((ln,i)=>x.fillText(ln,w/2,Math.round(10*sf0)+fs0*(1.1+i*1.25)))}
  const sf=h/st.clientHeight;let top=h-Math.round(8*sf);
