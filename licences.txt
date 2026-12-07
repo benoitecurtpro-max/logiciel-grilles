@@ -1,0 +1,8 @@
+# Licences du logiciel complet — une ligne par licence (créée avec le générateur privé).
+81ae554424097cc95f0a6bfe2028cccd UCENQIDxgs95mgIlWHxMlwqEmWtbCSVNSEnSIwRzKvBFwUDRYT7IqbIg58Go/y8CWGavYfFudlY9WuDK  # Pascaline V.
+e8b8f7ec842601a81497216ec93d527e ecaaKR9/YSHt32s01RjXz5p/pgGqAoFpxGoVpwdo4WyezNAIockRYGXu9p6o920OrMoGHx65XawcrWBt  # Nathalie N.
+f080490476f3f9c779c235a83c0d7f38 9pK6JEGFiv59/rZH85KZ+KAucr3O1F00V4FafTwrUuY1IXOlWzh0QZasPtEVrSyTb1Urd8Aahv8Na7A7  # Dominique C.
+40d9712b5dde8c2f84041ec00cebe3c8 4bnOJMHmEK1TpsXh93gpppydHYvs8mdboDvQhB3M0z7c/GcL3MGwMTPoGZPauuJnhj1Whes1hs91Ky59  # Françoise B.
+5efe075c70d4b8392a569980158336cf O16c/o2tDbVWCEbEW8ab+OxzfMS2hI0qsyxuLkKL3q6R775tylRInDWwXNkukD0pAhi2bcRy889cKg5O  # Delphine P.
+0610bf1aee8e8a16f7be167d1d935c41 JkL9OHltQfpcmnjvO1dId368mfu6rRgqhDHk/5rn7VAnb0KO7fcava0XvcJrt+xjamqcAgfgEUWYafjQ  # Estelle E.
+8558822816c51af828535f62ef09cc35 OQbfFYTTyagBpmb4xSieuhcraqagkUkgCSQngb1sxuLRlAmzaZAHEmaECGZM8Ts5/HyKvNyIls37sY1B  # Ben
