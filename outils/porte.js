@@ -1,5 +1,6 @@
 (function(){
 if(location.protocol=="http:"&&!/^(localhost|127\.)/.test(location.hostname)){location.replace("https:"+location.href.slice(5));return}
+const LK=PRODUIT=="n12"?"licMayaN12":"licMaya";
 const S=window.crypto&&crypto.subtle,te=new TextEncoder(),td=new TextDecoder();
 const licNorm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/\s+/g," ").trim();
 const codeNorm=c=>String(c).toUpperCase().replace(/[^0-9A-Z]/g,"");
@@ -24,13 +25,13 @@ async function ouvrir(nom,code){
  const e=document.getElementById("licn");if(e){e.textContent="Licence : "+nom;e.hidden=false}
  pay.s.forEach(c=>{const x=document.createElement("script");x.textContent=c;document.body.appendChild(x)});
  return true}
-async function essai(n,c,memo){try{const ok=await ouvrir(n,c);if(ok&&memo)try{localStorage.setItem("licMaya",JSON.stringify({n,c:c.trim().toUpperCase()}))}catch(e){}return ok}
+async function essai(n,c,memo){try{const ok=await ouvrir(n,c);if(ok&&memo)try{localStorage.setItem(LK,JSON.stringify({n,c:c.trim().toUpperCase()}))}catch(e){}return ok}
  catch(e){err("Le logiciel n’a pas pu s’ouvrir. Vérifiez votre connexion internet puis réessayez.");return null}}
 const f=document.getElementById("licf");
 if(!S){err("Votre navigateur est trop ancien ou la page n’est pas ouverte en https. Ouvrez https://logiciel.benoitecurt.fr avec un navigateur à jour.");return}
 f.onsubmit=async ev=>{ev.preventDefault();const b=f.querySelector("button");if(b)b.disabled=true;err("Ouverture en cours…");
  const n=document.getElementById("licn_in").value.trim(),c=document.getElementById("lic_in").value;
  const ok=await essai(n,c,true);if(b)b.disabled=false;if(ok===false)err("Nom ou code incorrect. Vérifiez l’orthographe du nom et le code (16 caractères).")};
-(async()=>{let v=null;try{v=JSON.parse(localStorage.getItem("licMaya")||"null")}catch(e){}
- if(v&&v.n&&v.c){err("Ouverture en cours…");const ok=await essai(v.n,v.c,false);if(ok===false){err("");try{localStorage.removeItem("licMaya")}catch(e){}}else if(ok)err("")}})();
+(async()=>{let v=null;try{v=JSON.parse(localStorage.getItem(LK)||"null")}catch(e){}
+ if(v&&v.n&&v.c){err("Ouverture en cours…");const ok=await essai(v.n,v.c,false);if(ok===false){err("");try{localStorage.removeItem(LK)}catch(e){}}else if(ok)err("")}})();
 })();
