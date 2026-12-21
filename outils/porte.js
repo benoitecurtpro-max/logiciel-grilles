@@ -19,6 +19,7 @@ async function ouvrir(nom,code){
  const k=await S.importKey("raw",K,"AES-GCM",false,["decrypt"]);const bl=ub64(document.getElementById("encp").textContent.trim());
  const pay=JSON.parse(td.decode(await S.decrypt({name:"AES-GCM",iv:bl.slice(0,12)},k,bl.slice(12))));
  document.getElementById("encp").remove();
+ {const b=document.getElementById("encb");if(b){try{const x=ub64(b.textContent.trim());window.__BEN=JSON.parse(td.decode(await S.decrypt({name:"AES-GCM",iv:x.slice(0,12)},wk,x.slice(12))))}catch(e){}b.remove()}}
  window.LICN=nom;if(pay.d)window.__DIC=pay.d;
  {const s=document.getElementById("asg");if(s)s.hidden=licNorm(nom)!=="ben"}
  const g=document.getElementById("licg");if(g)g.remove();
